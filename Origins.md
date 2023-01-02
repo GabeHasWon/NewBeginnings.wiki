@@ -1,58 +1,60 @@
 This page will cover origins (aka backgrounds, "classes") and their specific nuances.
+
 If you're in-game, all of these descriptions will be on the character creation menu under the little list button in the naming/difficulty screen.
 
+
 ## Default Origins
-Purist: Default start.
+**The Purist:** Default start.
 
-**Knight:** Full iron armor, silver broadsword
+**The Knight:** Full iron armor, silver broadsword
 
-**Huntsman:** Hunter cloak, gold bow, endless quiver
+**The Huntsman:** Hunter cloak, gold bow, endless quiver
 
-**Wizard:** 60 mana, 80 max health, a sapphire staff and robe and a wizard hat
+**The Wizard:** 60 mana, 80 max health, a sapphire staff and robe and a wizard hat
 
-**Beastmaster:** 80 max health, a leather whip and a slime staff
+**The Beastmaster:** 80 max health, a leather whip and a slime staff
 
-**Shinobi:** Tabi, katana, 80 max health
+**The Shinobi:** Tabi, katana, 80 max health
 
-**Alchemist:** Alchemy table, 50 bottled water, 12 herb bags
+**The Alchemist:** Alchemy table, 50 bottled water, 12 herb bags
 
-**Demoman:** 1 dynamite, 5 bombs, 10 grenades
+**The Demoman:** 1 dynamite, 5 bombs, 10 grenades
 
-**Boomer:** Lawn mower, sunglasses, BBQ ribs, grilled squirrel
+**The Boomer:** Lawn mower, sunglasses, BBQ ribs, grilled squirrel
 
-**Zoomer:** Goggles, a cell phone, 40 max health
+**The Zoomer:** Goggles, a cell phone, 40 max health
 
-**Tiger:** Cat ears, a fox tail, tiger climbing gear, a bladed glove
+**The Tiger:** Cat ears, a fox tail, tiger climbing gear, a bladed glove
 
-**Builder:** Portable stool, an architect gizmo pack, 500 wood and stone, Painter instead of Guide
+**The Builder:** Portable stool, an architect gizmo pack, 500 wood and stone, Painter instead of Guide
 
-**Thief:** Lucky coin, platinum shortsword, 300 poisoned knives
+**The Thief:** Lucky coin, platinum shortsword, 300 poisoned knives
 
-**Firestarter:** Magma stone, 300 molotov cocktails, a flare gun with 50 flares, 100 torches
+**The Firestarter:** Magma stone, 300 molotov cocktails, a flare gun with 50 flares, 100 torches
 
-**Pirate:** Eye patch, a gold ring, a sextant, a rusty cutlass, a keg and 200 sails
+**The Pirate:** Eye patch, a gold ring, a sextant, a rusty cutlass, a keg and 200 sails
 
-**Deprived:** 80 max health, a deprived blade, a deprived lantern, 3 healing potions
+**The Deprived:** 80 max health, a deprived blade, a deprived lantern, 3 healing potions
 
-**Lumberjack:** Lucy the Axe, a sawmill, 12 apples, and 300 of normal, boreal, palm, ebon, shade, rich mahogany, and dynasty wood
+**The Lumberjack:** Lucy the Axe, a sawmill, 12 apples, and 300 of normal, boreal, palm, ebon, shade, rich mahogany, and dynasty wood
 
-**Nobleman:** Diamond ring, a gold watch, 20 max health, a platinum coin. Can only be played in Mediumcore or Hardcore
+**The Nobleman:** Diamond ring, a gold watch, 20 max health, a platinum coin. Can only be played in Mediumcore or Hardcore
 
-**Fisherman:** High test fishing line, angler hat, a reinforced fishing pole, 3 cans of worms, Angler instead of the Guide
+**The Fisherman:** High test fishing line, angler hat, a reinforced fishing pole, 3 cans of worms, Angler instead of the Guide
 
-**Trailblazer:** Hermes boots, an aglet, and an anklet of the wind
+**The Trailblazer:** Hermes boots, an aglet, and an anklet of the wind
 
-**Adventurer:** Grappling hook, 100 torches, a full archeologist vanity set, 5 dangersense and spelunker potions
+**The Adventurer:** Grappling hook, 100 torches, a full archeologist vanity set, 5 dangersense and spelunker potions
 
-**Farmer:** Summer hat, a sickle, 200 hay, and 12 daybloom, blinkroot, moonglow, waterleaf, shiverthorn, deathweed, and fireblossom seeds
+**The Farmer:** Summer hat, a sickle, 200 hay, and 12 daybloom, blinkroot, moonglow, waterleaf, shiverthorn, deathweed, and fireblossom seeds
 
-**Spelunker:** Ancient chisel, mining helmet, a gold pickaxe, 15 bombs and 10 spelunker potions
+**The Spelunker:** Ancient chisel, mining helmet, a gold pickaxe, 15 bombs and 10 spelunker potions
 
-**Bookworm:** Worn spellbook, a guide to plant fiber cordage, 8 books, guide to critter companionship
+**The Bookworm:** Worn spellbook, a guide to plant fiber cordage, 8 books, guide to critter companionship
 
-**Druid:** A guide to plant fiber cordage, a vilethorn, a staff of regrowth, 3 herb bags, 10 clay pots
+**The Druid:** A guide to plant fiber cordage, a vilethorn, a staff of regrowth, 3 herb bags, 10 clay pots
 
-**Slayer:** Boomstick, 140 max health, infinite musket balls, spawns in the outer 2/3rds of Hell
+**The Slayer:** Boomstick, 140 max health, infinite musket balls, spawns in the outer 2/3rds of Hell
 
 
 ## Unlockable Origins
