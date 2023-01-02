@@ -2,8 +2,11 @@ This page will cover origins (aka backgrounds, "classes") and their specific nua
 
 If you're in-game, all of these descriptions will be on the character creation menu under the little list button in the naming/difficulty screen.
 
+### If you do not wish to be spoiled, do not check the bottom of the page, as it describes all unlockable origins!
 
-## Default Origins
+***
+
+# Default Origins
 **The Purist:** Default start.
 
 **The Knight:** Full iron armor, silver broadsword
@@ -56,8 +59,9 @@ If you're in-game, all of these descriptions will be on the character creation m
 
 **The Slayer:** Boomstick, 140 max health, infinite musket balls, spawns in the outer 2/3rds of Hell
 
+***
 
-## Unlockable Origins
+# Unlockable Origins
 **The Alternate:** Starts with tin tools instead of copper
 
 Unlocked by using your first origin
