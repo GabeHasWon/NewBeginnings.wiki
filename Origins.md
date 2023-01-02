@@ -2,7 +2,7 @@ This page will cover origins (aka backgrounds, "classes") and their specific nua
 
 If you're in-game, all of these descriptions will be on the character creation menu under the little list button in the naming/difficulty screen.
 
-### If you do not wish to be spoiled, do not check the bottom of the page, as it describes all unlockable origins!
+**If you do not wish to be spoiled, do not check the bottom of the page, as it describes all unlockable origins!**
 
 ***
 
