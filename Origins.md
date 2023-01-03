@@ -13,7 +13,7 @@ If you're in-game, all of these descriptions will be on the character creation m
 
 **The Huntsman:** Hunter cloak, gold bow, endless quiver
 
-**The Wizard:** 60 mana, 80 max health, a sapphire staff and robe and a wizard hat
+**The Wizard:** 60 mana, 80 max health, a topaz staff and robe and a wizard hat
 
 **The Beastmaster:** 80 max health, a leather whip and a slime staff
 
@@ -21,7 +21,7 @@ If you're in-game, all of these descriptions will be on the character creation m
 
 **The Alchemist:** Alchemy table, 50 bottled water, 12 herb bags
 
-**The Demoman:** 1 dynamite, 5 bombs, 10 grenades
+**The Demoman:** 2 dynamite, 10 bombs, 15 grenades
 
 **The Boomer:** Lawn mower, sunglasses, BBQ ribs, grilled squirrel
 
@@ -33,13 +33,13 @@ If you're in-game, all of these descriptions will be on the character creation m
 
 **The Thief:** Lucky coin, platinum shortsword, 300 poisoned knives
 
-**The Firestarter:** Magma stone, 300 molotov cocktails, a flare gun with 50 flares, 100 torches
+**The Firestarter:** Wand of Sparking, 300 molotov cocktails, a flare gun with 50 flares, 100 torches
 
 **The Pirate:** Eye patch, a gold ring, a sextant, a rusty cutlass, a keg and 200 sails
 
 **The Deprived:** 80 max health, a deprived blade, a deprived lantern, 3 healing potions
 
-**The Lumberjack:** Lucy the Axe, a sawmill, 12 apples, and 300 of normal, boreal, palm, ebon, shade, rich mahogany, and dynasty wood
+**The Lumberjack:** Lumber axe, a sawmill, 12 apples, and 300 of normal, boreal, palm, ebon, shade, rich mahogany, and dynasty wood
 
 **The Nobleman:** Diamond ring, a gold watch, 20 max health, a platinum coin. Can only be played in Mediumcore or Hardcore
 
@@ -51,7 +51,7 @@ If you're in-game, all of these descriptions will be on the character creation m
 
 **The Farmer:** Summer hat, a sickle, 200 hay, and 12 daybloom, blinkroot, moonglow, waterleaf, shiverthorn, deathweed, and fireblossom seeds
 
-**The Spelunker:** Ancient chisel, mining helmet, a gold pickaxe, 15 bombs and 10 spelunker potions
+**The Spelunker:** Ancient chisel, mining helmet, a gold pickaxe, iron minecart, 15 bombs and 10 spelunker potions
 
 **The Bookworm:** Worn spellbook, a guide to plant fiber cordage, 8 books, guide to critter companionship
 
