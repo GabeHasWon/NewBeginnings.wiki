@@ -21,7 +21,7 @@ If you're in-game, all of these descriptions will be on the character creation m
 
 **The Alchemist:** Alchemy table, 50 bottled water, 12 herb bags
 
-**The Demoman:** 2 dynamite, 10 bombs, 15 grenades
+**The Demoman:** 2 dynamite, 10 bombs, 15 grenades, and the Demolitionist instead of Guide
 
 **The Boomer:** Lawn mower, sunglasses, BBQ ribs, grilled squirrel
 
