@@ -1,5 +1,5 @@
 Welcome to the wiki for New Beginnings!
 
-This will contain both the typical wiki for information on the mod and documentation of the mod's API in the future.
+This wiki contains information on the mod's [origins, shown here](https://github.com/GabeHasWon/NewBeginnings/wiki/Origins) along with API and cross mod tools, [shown here.](https://github.com/GabeHasWon/NewBeginnings/wiki/Adding-Custom-Origins)
 
 If you have further questions, [join the discord!](discord.gg/uBNnznSfur)
