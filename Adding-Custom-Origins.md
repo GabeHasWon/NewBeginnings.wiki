@@ -28,7 +28,7 @@ The call returns true if the origin was successfully created and added. It throw
 
 ## Additional Overloads 
 
-There's additional overloads, shown here:
+There's additional overloads for the basic AddOrigin, shown here:
 
 ```cs
 bool Call(string type, Asset<Texture2D> texture, string texName, string name, string flavour, string description, (int, int)[] inventory, int head, int body, int legs)
