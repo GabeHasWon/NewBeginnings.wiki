@@ -59,6 +59,12 @@ If you're in-game, all of these descriptions will be on the character creation m
 
 **The Slayer:** Boomstick, 140 max health, infinite musket balls, spawns in the outer 2/3rds of Hell
 
+**The Australian:** Kylie Boomerang, cowboy vanity, always upside down
+
+**The Frozen:** Snowball cannon, 999 snowballs, pink snow set
+
+**The Bereaved:** Tragic umbrella, funeral set, spawns in a graveyard
+
 ***
 
 # Unlockable Origins
