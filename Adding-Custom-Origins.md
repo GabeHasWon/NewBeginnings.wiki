@@ -1,4 +1,4 @@
-This tutorial is updated for 1.4.4! Check the [1.4.3 page if you're not ported yet.](https://github.com/GabeHasWon/NewBeginnings/wiki/(1.4.3)-Adding-Custom-Origins)
+## This tutorial is updated for 1.4.4! Check the [1.4.3 page if you're not ported yet.](https://github.com/GabeHasWon/NewBeginnings/wiki/(1.4.3)-Adding-Custom-Origins)
 
 For modders who want to add their own origins to the mod, New Beginnings supports Mod.Calls in order to construct and add a custom origin. 
 Custom origins are automatically saved, loaded, added and sorted. The definition is all you need to worry about.
