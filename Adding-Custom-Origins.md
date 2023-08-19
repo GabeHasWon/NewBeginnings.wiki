@@ -126,6 +126,12 @@ Example:
 
 ***
 
+## In-Use Reference
+
+My other mod, Verdant, implements two origins which showcase the cross mod tools shown here. If you want to see it in action, or prefer seeing fully implemented code, [refer to this file](https://github.com/GabeHasWon/VerdantMod/blob/1.4.4/Systems/ModCompat/NewBeginningsCompatibility.cs). This file will always be fully up to date with any relevant changes to New Beginnings!
+
+***
+
 # Misc
 
 ```cs
