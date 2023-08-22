@@ -65,6 +65,10 @@ If you're in-game, all of these descriptions will be on the character creation m
 
 **The Bereaved:** Tragic umbrella, funeral set, spawns in a graveyard
 
+**The Chef:** Chef's vanity, bloody machete, cooking pot, 3 cooked fish, 3 apples, 1 cooked shrimp, 1 fruit salad
+
+**The Confused:** Gold bow, 100 wooden arrows, damage classes are switched around in this order: summon -> ranged, ranged -> magic, magic -> melee, melee -> summon
+
 ***
 
 # Unlockable Origins
