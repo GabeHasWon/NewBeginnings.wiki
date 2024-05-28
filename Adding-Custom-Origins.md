@@ -145,3 +145,10 @@ bool Call(string type ["SetOriginIcon"], Asset[Texture2D] asset, string texName)
 Sets any given origin's icon to the given asset. Can be used to override any mod's icon. All New Beginnings icons can be [found here.](https://github.com/GabeHasWon/NewBeginnings/tree/master/Assets/Textures/BackgroundIcons)
 
 It can also be used to add an icon without adding an origin immediately, if that's useful for some reason.
+
+```cs
+bool Call(string type ["RemoveOrigin"], string identity, Mod mod);
+```
+
+Removes the given origin from the game. This will make characters with the removed origin simply "Name the Unloaded", which does nothing but hold the reference to the unloaded origin such that it can be reloaded in the future. 
+This will also warn the user in their log that your mod has removed an origin in order to deter malicious code.
