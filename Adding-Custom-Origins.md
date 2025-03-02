@@ -152,3 +152,9 @@ bool Call(string type ["RemoveOrigin"], string identity, Mod mod);
 
 Removes the given origin from the game. This will make characters with the removed origin simply "Name the Unloaded", which does nothing but hold the reference to the unloaded origin such that it can be reloaded in the future. 
 This will also warn the user in their log that your mod has removed an origin in order to deter malicious code.
+
+```cs
+bool Delay(string type ["Delay"], Action action);
+```
+
+Delays the given Action until right after all New Beginnings origins are added, and right before all crossmod origins are added. This allows you to add in origins properly even if your mod loads before New Beginnings.
