@@ -80,3 +80,13 @@ Unlocked by using your first origin
 **The Accursed:** Starts with gold tools, the Dryad instead of the Guide, and pearlwood armor - in Hardmode
 
 Unlocked by beating the Wall of Flesh with an origin character
+
+
+**Renewed:** Allows you to use a set of restricted items to your liking using the Custom origin.
+
+Unlocked by beating the Moon Lord. (This requires having beaten the Moon Lord with the mod on.)
+
+
+**Terrarian:** Allows you to use any item (with very, very few restrictions) using the Custom origin.
+
+Unlocked by beating the Moon Lord with an origin character.
