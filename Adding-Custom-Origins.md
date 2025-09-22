@@ -154,7 +154,13 @@ Removes the given origin from the game. This will make characters with the remov
 This will also warn the user in their log that your mod has removed an origin in order to deter malicious code.
 
 ```cs
-bool Delay(string type ["Delay"], Action action);
+bool Call(string type ["Delay"], Action action);
 ```
 
 Delays the given Action until right after all New Beginnings origins are added, and right before all crossmod origins are added. This allows you to add in origins properly even if your mod loads before New Beginnings.
+
+```cs
+bool Call(string type ["Splash"], LocalizedText text);
+```
+
+Adds the given text as an option for the splash text in the origins selection menu.
