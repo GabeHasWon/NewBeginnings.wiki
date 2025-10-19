@@ -11,7 +11,7 @@ If you're in-game, all of these descriptions will be on the character creation m
 
 **The Knight:** Full iron armor, silver broadsword
 
-**The Huntsman:** Hunter cloak, gold bow, endless quiver
+**The Huntsman:** Hunter cloak, gold bow, 200 arrows
 
 **The Wizard:** 60 mana, 80 max health, a topaz staff and robe and a wizard hat
 
