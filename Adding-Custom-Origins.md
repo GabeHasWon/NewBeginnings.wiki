@@ -102,7 +102,7 @@ Creates a `DelegateData` with the specified information.
 
 `hasCustomSpawn` tells the game if the origin has a custom spawn.
 
-`actualSpawn` overrides the spawn if `hasCustomSpawn` returns true during world generation.
+`actualSpawn` overrides the spawn if `hasCustomSpawn` returns true during world generation. Note that you may still return `Point16.NegativeOne` if you want to use the 'default' spawn, for cases where you can't find a valid alternate spawn point.
 
 `modifyCreation` is run right before the player is saved for the first time. This is used by the Nobleman origin to force either hardcore or mediumcore difficulties.
 
